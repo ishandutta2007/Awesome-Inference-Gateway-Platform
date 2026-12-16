@@ -49,6 +49,7 @@ Welcome to the **Awesome Inference Gateway Platform** repository—a comprehensi
 | **[TrueFoundry AI Gateway](https://www.truefoundry.com/)** | **$40 Million** (Valuation) | $100.00 / month (Developer Plan) | 14-day free trial ($50 infra credits) | Internal developer platform and governance gateway for routing LLMs across hybrid and multi-cloud setups. |
 | **[OpenRouter](https://openrouter.ai/)** | **$30 Million** (Valuation) | $0.05 / 1M tokens (pay-per-token) | 20+ free models (200 req/min limit) | Unified API marketplace and router delivering pay-as-you-go access to hundreds of proprietary and open LLMs. |
 | **[Zuplo AI Gateway](https://zuplo.com/)** | **$25 Million** (Valuation) | $25.00 / month (Edge Plan) | 100,000 requests / month free forever | OpenAPI-native edge API gateway featuring AI rate-limiting, key management, and prompt routing. |
+| **[APIClaw](https://apiclaw.biz)** | — | $19.00 / month (500 requests/day; plans up to $129.00 / month for 8,000 requests/day) | Free trial: 50 requests, no card required | Flat-rate OpenAI-compatible AI API gateway charged per request, not per token; 33 AI coding models (Claude Fable 5, Opus 5.5, Sonnet 5, GPT-6 Sol, GLM-5.4, Kimi K3, Qwen4 Max, DeepSeek V4.1), 1M input / 128K output; works with Claude Code, Cursor, Codex, and Cline; MCP server included. |
 
 ---
 
