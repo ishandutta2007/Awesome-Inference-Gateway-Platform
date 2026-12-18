@@ -88,6 +88,9 @@ Open-source inference gateways empower engineering teams to host unified OpenAI-
 10. **[Envoy AI Gateway](https://github.com/envoyproxy/ai-gateway)** [![GitHub_Stars](https://img.shields.io/github/stars/envoyproxy/ai-gateway?style=social&color=white)](https://github.com/envoyproxy/ai-gateway/stargazers)  
     Official Envoy Proxy project extension dedicated to GenAI traffic routing, Kubernetes-native Gateway API specs, and multi-provider load balancing.
 
+11. **[ai-panel](https://github.com/ai-dashboad/ai-panel)** [![GitHub_Stars](https://img.shields.io/github/stars/ai-dashboad/ai-panel?style=social&color=white)](https://github.com/ai-dashboad/ai-panel/stargazers)  
+    MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) and React. Provides OpenAI and Anthropic compatibility with cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing. Deployable with Docker.
+
 ---
 
 ## 🛠️ Key Features & Architecture Patterns
